@@ -1,0 +1,22 @@
+{
+    "incident_id": "INC-001",
+    "service": "Payment Service",
+    "timestamp": "2026-12-23T10:30:00",
+    "alerts": [
+        {
+            "type": "HIGH_CPU",
+            "value": 95
+        }
+    ],
+    "logs": [
+        {
+            "level": "ERROR",
+            "message": "Database connection timeout"
+        }
+    ],
+    "metrics": {
+        "cpu_usage": 95,
+        "memory_usage": 80,
+        "response_time": 5000
+    }
+}

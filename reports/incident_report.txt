@@ -1,0 +1,39 @@
+==================================================
+          ROOTIQ-AI INCIDENT ANALYSIS REPORT
+==================================================
+
+Incident ID: INC-001
+Total Findings: 5
+
+--------------------------------------------------
+INCIDENT FINDINGS
+--------------------------------------------------
+
+Finding 1
+Issue: High CPU Usage
+Severity: CRITICAL
+Details: CPU usage is 95%
+
+Finding 2
+Issue: Elevated Memory Usage
+Severity: WARNING
+Details: Memory usage is 80%
+
+Finding 3
+Issue: Slow Response Time
+Severity: CRITICAL
+Details: Response time is 5000 ms
+
+Finding 4
+Issue: HIGH_CPU
+Severity: WARNING
+Details: Alert value: 95
+
+Finding 5
+Issue: System Error
+Severity: CRITICAL
+Details: Database connection timeout
+
+==================================================
+             END OF REPORT
+==================================================
